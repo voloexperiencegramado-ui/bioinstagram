@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Volo Experience | Hospedagem por temporada em Gramado/RS</title>
+  <meta name="description" content="Conheça nossas 3 opções de Airbnb em Gramado. Todas a 5 minutos da Rua Coberta e dos principais pontos da cidade.">
+  <meta name="theme-color" content="#141414">
+  <link rel="canonical" href="https://links.voloexperience.com.br/">
+
+  <!-- Prévia ao compartilhar -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Volo Experience">
+  <meta property="og:title" content="Volo Experience | Airbnb em Gramado">
+  <meta property="og:description" content="Conheça nossas 3 opções de Airbnb em Gramado. Todas a 5 minutos da Rua Coberta e dos principais pontos da cidade.">
+  <meta property="og:url" content="https://links.voloexperience.com.br/">
+  <meta property="og:image" content="https://links.voloexperience.com.br/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1498770515729839');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1498770515729839&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root{
+      --gold:#DCB94A;
+      --gold-soft:#C9A53D;
+      --bg:#121212;
+      --card:#1B1B1B;
+      --btn:#252525;
+      --btn-hover:#2E2E2E;
+      --line:rgba(220,185,74,.35);
+      --text:#F5F0E6;
+      --muted:#C4BEB0;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      min-height:100vh;min-height:100dvh;
+      background:radial-gradient(1200px 600px at 50% -10%,#2a2518 0%,var(--bg) 60%);
+      color:var(--text);
+      font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+      display:flex;justify-content:center;align-items:flex-start;
+      padding:0;
+    }
+    .card{
+      width:100%;max-width:480px;min-height:100vh;min-height:100dvh;
+      background:var(--card);
+      padding:44px 22px calc(32px + env(safe-area-inset-bottom));
+      display:flex;flex-direction:column;align-items:center;
+    }
+    @media (min-width:520px){
+      body{align-items:center;padding:32px 0}
+      .card{min-height:0;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+    }
+    .logo{
+      width:96px;height:96px;border-radius:50%;object-fit:cover;
+      border:2px solid var(--gold);box-shadow:0 0 0 5px rgba(220,185,74,.12);
+    }
+    h1{
+      margin-top:18px;font-family:'Cormorant Garamond',Georgia,serif;
+      font-weight:600;font-size:1.75rem;letter-spacing:.02em;color:var(--gold);text-align:center;
+    }
+    .desc{
+      margin-top:10px;max-width:36ch;text-align:center;
+      font-size:.95rem;line-height:1.55;color:var(--muted);
+    }
+    .feats{list-style:none;margin-top:18px;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(220,185,74,.05)}
+    .feats li{display:flex;align-items:center;gap:8px;font-size:.82rem;line-height:1.25;color:var(--text)}
+    .feats svg{width:22px;height:22px;flex:none;color:var(--gold)}
+    .social{display:flex;gap:14px}
+    .links{list-style:none;width:100%;margin-top:22px;display:flex;flex-direction:column;gap:16px}
+    .stay{background:var(--btn);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+    .gallery{position:relative}
+    .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+    .slides::-webkit-scrollbar{display:none}
+    .slides img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;scroll-snap-align:center;display:block;background:#333}
+    .dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+    .dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);transition:all .2s}
+    .dots i.on{background:var(--gold);width:16px;border-radius:3px}
+    .nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;
+      background:rgba(18,18,18,.65);color:#fff;font-size:20px;line-height:1;display:none;place-items:center}
+    .nav.prev{left:8px}.nav.next{right:8px}
+    @media (hover:hover){.nav{display:grid}.nav:hover{background:var(--gold);color:#121212}}
+    .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px}
+    .info h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.2rem;text-align:center;color:var(--text)}
+    .btn{
+      display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 18px;
+      background:var(--gold);color:#121212;border-radius:14px;text-decoration:none;font-weight:600;font-size:.98rem;
+      transition:transform .2s ease,background .2s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent;
+    }
+    .btn:hover,.btn:focus-visible{background:#E8C860;transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.4)}
+    .btn:active{transform:scale(.98)}
+    .btn:focus-visible,.ig:focus-visible,.nav:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    footer{margin-top:auto;padding-top:36px;display:flex;flex-direction:column;align-items:center;gap:10px}
+    .ig{
+      display:grid;place-items:center;width:46px;height:46px;border-radius:50%;
+      color:var(--gold);border:1px solid var(--line);transition:background .2s,color .2s,transform .2s;
+    }
+    .ig:hover{background:var(--gold);color:#121212;transform:translateY(-2px)}
+    .ig svg{width:22px;height:22px}
+    footer small{font-size:.75rem;color:var(--muted)}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="assets/logo.webp" width="96" height="96" alt="Logo Volo Experience Gramado">
+    <h1>voloexperiencegramado</h1>
+    <p class="desc">Conheça nossas 3 opções de Airbnb em Gramado. Todas a 5 minutos da Rua Coberta e dos principais pontos da cidade.</p>
+
+    <ul class="feats" aria-label="Características dos apartamentos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.4 0 4 1.8 4 4.5"/></svg><span>6 hóspedes</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7"/><path d="M3 14h18v4"/><path d="M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg><span>2 quartos</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M6 12V6a2 2 0 0 1 3.5-1.3"/><path d="M7 19l-1 2M17 19l1 2"/></svg><span>2,5 banheiros</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-5h6v5"/><path d="M9 17.5h6"/></svg><span>1 garagem coberta e privativa</span></li>
+    </ul>
+
+    <ul class="links">
+      <li class="stay">
+        <div class="gallery" data-gallery>
+          <div class="slides">
+            <img src="assets/308-1.webp" width="720" height="405" alt="Volo Home 308 em Gramado - foto 1">
+            <img src="assets/308-2.webp" width="720" height="405" loading="lazy" alt="Volo Home 308 em Gramado - foto 2">
+            <img src="assets/308-3.webp" width="720" height="405" loading="lazy" alt="Volo Home 308 em Gramado - foto 3">
+            <img src="assets/308-4.webp" width="720" height="405" loading="lazy" alt="Volo Home 308 em Gramado - foto 4">
+          </div>
+          <button class="nav prev" type="button" aria-label="Foto anterior">‹</button>
+          <button class="nav next" type="button" aria-label="Próxima foto">›</button>
+          <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="info">
+          <h2>Volo Home - 308</h2>
+          <a class="btn" data-track="airbnb_308" target="_blank" rel="noopener noreferrer"
+             href="https://www.airbnb.com.br/rooms/1716045736525949313?utm_source=instagram&utm_medium=bio">Ver no Airbnb</a>
+        </div>
+      </li>
+      <li class="stay">
+        <div class="gallery" data-gallery>
+          <div class="slides">
+            <img src="assets/306-1.webp" width="720" height="405" alt="Volo Home 306 em Gramado - foto 1">
+            <img src="assets/306-2.webp" width="720" height="405" loading="lazy" alt="Volo Home 306 em Gramado - foto 2">
+            <img src="assets/306-3.webp" width="720" height="405" loading="lazy" alt="Volo Home 306 em Gramado - foto 3">
+            <img src="assets/306-4.webp" width="720" height="405" loading="lazy" alt="Volo Home 306 em Gramado - foto 4">
+          </div>
+          <button class="nav prev" type="button" aria-label="Foto anterior">‹</button>
+          <button class="nav next" type="button" aria-label="Próxima foto">›</button>
+          <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="info">
+          <h2>Volo Home - 306</h2>
+          <a class="btn" data-track="airbnb_306" target="_blank" rel="noopener noreferrer"
+             href="https://www.airbnb.com.br/rooms/1716031997715979876?utm_source=instagram&utm_medium=bio">Ver no Airbnb</a>
+        </div>
+      </li>
+      <li class="stay">
+        <div class="gallery" data-gallery>
+          <div class="slides">
+            <img src="assets/304-1.webp" width="720" height="405" alt="Volo Garden 304 em Gramado - foto 1">
+            <img src="assets/304-2.webp" width="720" height="405" loading="lazy" alt="Volo Garden 304 em Gramado - foto 2">
+            <img src="assets/304-3.webp" width="720" height="405" loading="lazy" alt="Volo Garden 304 em Gramado - foto 3">
+            <img src="assets/304-4.webp" width="720" height="405" loading="lazy" alt="Volo Garden 304 em Gramado - foto 4">
+          </div>
+          <button class="nav prev" type="button" aria-label="Foto anterior">‹</button>
+          <button class="nav next" type="button" aria-label="Próxima foto">›</button>
+          <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="info">
+          <h2>Volo Garden - 304</h2>
+          <a class="btn" data-track="airbnb_304" target="_blank" rel="noopener noreferrer"
+             href="https://www.airbnb.com.br/rooms/1578946031034397920?utm_source=instagram&utm_medium=bio">Ver no Airbnb</a>
+        </div>
+      </li>
+    </ul>
+
+    <footer>
+      <div class="social">
+        <a class="ig" data-track="instagram" href="https://www.instagram.com/voloexperience/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Volo Experience"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="ig" data-track="site" href="https://voloexperience.com.br/?utm_source=instagram&utm_medium=bio" target="_blank" rel="noopener noreferrer" aria-label="Site do Volo Experience"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 3.8 5.6 3.8 9S14.6 18.4 12 21c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></a>
+        <a class="ig" data-track="google_meu_negocio" href="https://share.google/ttSvAiyo9lsLhkMud" target="_blank" rel="noopener noreferrer" aria-label="Volo Experience no Google (avaliações e localização)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 0 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+      </div>
+      <small>Gramado · RS</small>
+    </footer>
+  </main>
+
+  <!-- Vercel Web Analytics (ative em Vercel > Projeto > Analytics) -->
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+
+  <script>
+    // Carrossel: atualiza pontos ao deslizar e liga as setas (desktop)
+    document.querySelectorAll('[data-gallery]').forEach(function (g) {
+      var s = g.querySelector('.slides'), dots = g.querySelectorAll('.dots i'), seen = {};
+      function idx() { return Math.round(s.scrollLeft / s.clientWidth); }
+      s.addEventListener('scroll', function () {
+        var i = idx();
+        dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      }, { passive: true });
+      function go(d) { s.scrollBy({ left: d * s.clientWidth, behavior: 'smooth' }); }
+      g.querySelector('.prev').onclick = function () { go(-1); };
+      g.querySelector('.next').onclick = function () { go(1); };
+    });
+
+    // Analytics de cliques: cada link tem data-track="nome".
+    // Envia para Vercel Analytics, e também para Meta Pixel / GA4 / dataLayer se existirem na página.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-track]');
+      if (!a) return;
+      var name = a.getAttribute('data-track');
+      try { window.va && window.va('event', { name: 'click_link', data: { link: name } }); } catch (_) {}
+      try { window.fbq && window.fbq('trackCustom', 'ClickLink', { link: name }); } catch (_) {}
+      try { window.gtag && window.gtag('event', 'click_link', { link: name }); } catch (_) {}
+      try { (window.dataLayer = window.dataLayer || []).push({ event: 'click_link', link: name }); } catch (_) {}
+    });
+  </script>
+</body>
+</html>
